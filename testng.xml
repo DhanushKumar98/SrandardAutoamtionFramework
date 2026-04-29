@@ -8,5 +8,5 @@
 		<classes>
 			<class name="com.runner.RunnerClass" />
 		</classes>
-	</test> <!-- Test -->
+	</test> <!-- Test -->							
 </suite> <!-- Suite -->
